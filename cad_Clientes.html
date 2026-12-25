@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Clientes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎬 CineMovie</h1>
+    <p>Cadastro de Clientes</p>
+</header>
+
+<nav>
+    <a href="index.html">Início</a>
+    <a href="cad_clientes.html">Clientes</a>
+    <a href="cadastro_filmes.html">Filmes</a>
+    <a href="locacoes.html">Locações</a>
+</nav>
+
+<form action="cadastro_Clientes.php" method="POST" class="formulario">
+
+    <h2>Cadastrar Cliente</h2>
+
+    <input type="text" name="nome" placeholder="Nome" required>
+
+    <input type="text" name="cpf" placeholder="CPF" required>
+
+    <input type="email" name="email" placeholder="Email" required>
+
+    <input type="text" name="fone" placeholder="Telefone" required>
+
+    <input type="submit" name="btn" value="Cadastrar">
+
+    <a href="index.html" class="voltar">← Voltar ao início</a>
+
+</form>
+
+</body>
+</html>

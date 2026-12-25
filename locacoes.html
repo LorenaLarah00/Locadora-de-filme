@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Registrar Locação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎬 CineMovie</h1>
+    <p>Registro de Locações</p>
+</header>
+
+<nav>
+    <a href="index.html">Início</a>
+    <a href="cad_clientes.html">Clientes</a>
+    <a href="cadastro_filmes.html">Filmes</a>
+    <a href="locacoes.html">Locações</a>
+</nav>
+
+<form action="cadastro_Locacao.php" method="POST" class="formulario">
+
+    <h2>Registrar Locação</h2>
+
+    <input type="number" name="id_cliente" placeholder="ID do Cliente" required>
+
+    <input type="number" name="id_filme" placeholder="ID do Filme" required>
+
+    <label>Data da locação</label>
+    <input type="date" name="data_locacao" required>
+
+    <label>Data da devolução</label>
+    <input type="date" name="data_devolucao" required>
+
+    <input type="submit" name="btn" value="Registrar">
+
+    <a href="index.html" class="voltar">← Voltar ao início</a>
+
+</form>
+
+</body>
+</html>

@@ -1,0 +1,166 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #10131f;
+    color: white;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #191f32;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    color: #e63946;
+    font-size: 35px;
+}
+
+header p {
+    margin-top: 10px;
+    color: #ccc;
+}
+
+/* Menu */
+nav {
+    background-color: #252c40;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 18px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e63946;
+}
+
+/* Boas-vindas */
+.boas-vindas {
+    text-align: center;
+    padding: 60px 20px 35px;
+}
+
+.boas-vindas h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #e63946;
+}
+
+/* Cards */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto 60px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #1c2438;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+    border: 1px solid #343d55;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #e63946;
+}
+
+.icone {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    margin-bottom: 12px;
+    color: #e63946;
+}
+
+.card p {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.card span {
+    background-color: #e63946;
+    padding: 10px 20px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+/* Rodapé */
+footer {
+    background-color: #191f32;
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+}
+
+/* Formulários */
+.formulario {
+    background-color: #1c2438;
+    width: 90%;
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.formulario h2 {
+    color: #e63946;
+    margin-bottom: 25px;
+}
+
+.formulario input,
+.formulario select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+}
+
+.formulario input[type="submit"] {
+    background-color: #e63946;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario input[type="submit"]:hover {
+    background-color: #b92332;
+}
+
+.voltar {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.voltar:hover {
+    color: #e63946;
+}
